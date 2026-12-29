@@ -1,0 +1,14 @@
+{
+  "node": {
+    "04d282a945803842d535d3b269584ebca2a29b1a": {
+      "workers": {
+        "app/hub/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Caddyb%5C%5CDownloads%5C%5Cstudy-hub%5C%5Cstudy-hub%5C%5Capp%5C%5Chub%5C%5Cactions.ts%22%2C%5B%22markComplete%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/hub/page": "rsc"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "qg8rqn9pAjkvDR/rK0P0CmxtrEtZwoyAn3kc3GUqENQ="
+}
